@@ -1,0 +1,39 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695d68a4dc97770fcb84fb0e",
+  "agent_purpose": "Answer customer support questions using website knowledge base",
+  "description": "Provides helpful customer support responses with confidence levels and suggests human contact when needed",
+  "response_schema": {
+    "status": "string",
+    "response": "string",
+    "confidence": "string",
+    "suggested_contact": "string",
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "response": "Our return policy allows you to return items within a specified period after purchase, provided they are in their original condition and packaging. For detailed information on the return window, accepted item conditions, and the return process, please refer to our website's return policy section. If you have a specific item or situation in mind, please let me know, or feel free to contact our customer support team for personalized assistance.",
+    "confidence": "high",
+    "suggested_contact": "If you need help with a particular order or have unique circumstances, we recommend contacting our human support for further assistance.",
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-21T12:54:21Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "response": "Our return policy allows you to return items within a specified period after purchase, provided they are in their original condition and packaging. For detailed information on the return window, accepted item conditions, and the return process, please refer to our website's return policy section. If you have a specific item or situation in mind, please let me know, or feel free to contact our customer support team for personalized assistance.",
+    "confidence": "high",
+    "suggested_contact": "If you need help with a particular order or have unique circumstances, we recommend contacting our human support for further assistance.",
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-21T12:54:21Z"
+    }
+  },
+  "test_timestamp": "2026-01-06T19:55:25.025717",
+  "test_passed": false
+}

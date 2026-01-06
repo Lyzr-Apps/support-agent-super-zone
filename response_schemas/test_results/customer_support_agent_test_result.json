@@ -1,0 +1,22 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695d68a4dc97770fcb84fb0e",
+  "test_message": "What is your return policy?",
+  "expected_purpose": "Answer customer support questions using website knowledge base",
+  "timestamp": "2026-01-06T19:55:25.019531",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'result' field"
+  ],
+  "actual_response": {
+    "status": "success",
+    "response": "Our return policy allows you to return items within a specified period after purchase, provided they are in their original condition and packaging. For detailed information on the return window, accepted item conditions, and the return process, please refer to our website's return policy section. If you have a specific item or situation in mind, please let me know, or feel free to contact our customer support team for personalized assistance.",
+    "confidence": "high",
+    "suggested_contact": "If you need help with a particular order or have unique circumstances, we recommend contacting our human support for further assistance.",
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-21T12:54:21Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"response\": \"Our return policy allows you to return items within a specified period after purchase, provided they are in their original condition and packaging. For detailed information on the return window, accepted item conditions, and the return process, please refer to our website's return policy section. If you have a specific item or situation in mind, please let me know, or feel free to contact our customer support team for personalized assistance.\",\n  \"confidence\": \"high\",\n  \"suggested_contact\": \"If you need help with a particular order or have unique circumstances, we recommend contacting our human support for further assistance.\",\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-21T12:54:21Z\"\n  }\n}"
+}
